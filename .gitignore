@@ -1,0 +1,97 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# ---------------------------
+# Virtual Environments
+# ---------------------------
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---------------------------
+# IDE / Editors
+# ---------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------
+# Environment & Config
+# ---------------------------
+*.env
+*.env.*
+!example.env  # Keep a template if you have one
+config.json
+config.yaml
+secret.json
+
+# ---------------------------
+# Logs / Databases
+# ---------------------------
+*.log
+logs/
+*.sqlite3
+*.db
+*.pid
+
+# ---------------------------
+# Testing / Coverage
+# ---------------------------
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.junit/
+.cache/
+
+# ---------------------------
+# FastAPI / Uvicorn
+# ---------------------------
+# Sometimes Uvicorn or Gunicorn may generate runtime files
+*.pid
+*.sock
+
+# ---------------------------
+# Docker
+# ---------------------------
+*.pid
+*.seed
+Dockerfile~
+docker-compose.override.yml
+.dockerignore
+
+# ---------------------------
+# Misc
+# ---------------------------
+*.bak
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+
+
+# ---------------------------
+# Static Files
+# ---------------------------
+output/
